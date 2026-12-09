@@ -1,0 +1,86 @@
+<svg viewBox="0 0 880 300" width="880" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="bg-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#181d2a" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="stage-glow" cx="76%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#0a0c10" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="top-beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#222736" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#38bdf8" stop-opacity="0.65"/>
+      <stop offset="75%" stop-color="#818cf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#222736" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="core-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="0.5" y="0.5" width="879" height="299" rx="16" fill="#0a0c10" stroke="#222736" stroke-width="1"/>
+  <rect x="1" y="1" width="878" height="298" rx="15" fill="url(#bg-grid)" opacity="0.65"/>
+  <rect x="1" y="1" width="878" height="298" rx="15" fill="url(#stage-glow)"/>
+  <line x1="80" y1="0.75" x2="800" y2="0.75" stroke="url(#top-beam)" stroke-width="1.5"/>
+
+  <!-- LEFT COLUMN: Editorial Identity (58%) -->
+  <rect x="40" y="34" width="232" height="24" rx="12" fill="#141925" stroke="#222736" stroke-width="1"/>
+  <circle cx="54" cy="46" r="3.2" fill="#38bdf8"/>
+  <text x="66" y="50" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="600" letter-spacing="0.8">FLUTTER · KOTLIN · ARCHITECTURE</text>
+
+  <text x="40" y="106" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="38" font-weight="700" letter-spacing="-1">Jack Fan</text>
+  <text x="206" y="106" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="400">范綱宸</text>
+
+  <text x="40" y="140" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5">8 years engineering modular mobile systems,</text>
+  <text x="40" y="162" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5">schema-driven UI, and release automation for</text>
+  <text x="40" y="184" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14.5">parallel team &amp; AI delivery.</text>
+
+  <line x1="40" y1="212" x2="476" y2="212" stroke="#222736" stroke-width="1"/>
+
+  <!-- 2 Proof Metrics -->
+  <text x="40" y="242" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19" font-weight="700">8 Years</text>
+  <text x="40" y="262" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">Software Eng. (6y Flutter + Kotlin)</text>
+
+  <text x="276" y="242" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19" font-weight="700">2,940+</text>
+  <text x="276" y="262" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">VS Code Marketplace Installs</text>
+
+  <!-- RIGHT COLUMN: Project-Native Architecture Stage (42%) -->
+  <rect x="506" y="28" width="336" height="244" rx="14" fill="#0f131b" stroke="#222736" stroke-width="1"/>
+
+  <!-- Stage Top Header -->
+  <text x="524" y="50" fill="#64748b" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5" letter-spacing="0.6">SYSTEM BLUEPRINT</text>
+  <circle cx="820" cy="46" r="3" fill="#38bdf8"/>
+  <line x1="506" y1="62" x2="842" y2="62" stroke="#222736" stroke-width="1"/>
+
+  <!-- Connectors -->
+  <path d="M 596 108 V 126 H 674 V 136" fill="none" stroke="#2e364a" stroke-width="1.2"/>
+  <path d="M 752 108 V 126 H 674 V 136" fill="none" stroke="#2e364a" stroke-width="1.2"/>
+  <path d="M 674 184 V 200 H 596 V 210" fill="none" stroke="#2e364a" stroke-width="1.2"/>
+  <path d="M 674 184 V 200 H 752 V 210" fill="none" stroke="#2e364a" stroke-width="1.2"/>
+
+  <!-- Top Row Nodes -->
+  <rect x="524" y="76" width="144" height="34" rx="8" fill="#151a26" stroke="#222736" stroke-width="1"/>
+  <circle cx="538" cy="93" r="2.8" fill="#38bdf8"/>
+  <text x="548" y="97" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">Dynamic Schema</text>
+
+  <rect x="680" y="76" width="144" height="34" rx="8" fill="#151a26" stroke="#222736" stroke-width="1"/>
+  <circle cx="694" cy="93" r="2.8" fill="#818cf8"/>
+  <text x="704" y="97" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">Auth &amp; Routing</text>
+
+  <!-- Center Highlight Core Node -->
+  <rect x="548" y="136" width="252" height="48" rx="10" fill="#151a26" stroke="url(#core-border)" stroke-width="1.4"/>
+  <text x="674" y="157" text-anchor="middle" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Modular Flutter &amp; Kotlin Core</text>
+  <text x="674" y="173" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5">UI Kits · Type-Safe Nav · Idempotency</text>
+
+  <!-- Bottom Row Nodes -->
+  <rect x="524" y="210" width="144" height="42" rx="8" fill="#151a26" stroke="#222736" stroke-width="1"/>
+  <text x="596" y="228" text-anchor="middle" fill="#f8fafc" font-family="-apple-system, sans-serif" font-size="11.5" font-weight="600">CI/CD &amp; E2E</text>
+  <text x="596" y="243" text-anchor="middle" fill="#64748b" font-family="ui-monospace, monospace" font-size="10">Actions · Fastlane</text>
+
+  <rect x="680" y="210" width="144" height="42" rx="8" fill="#151a26" stroke="#222736" stroke-width="1"/>
+  <text x="752" y="228" text-anchor="middle" fill="#f8fafc" font-family="-apple-system, sans-serif" font-size="11.5" font-weight="600">Dev Tooling</text>
+  <text x="752" y="243" text-anchor="middle" fill="#64748b" font-family="ui-monospace, monospace" font-size="10">4 VS Code Exts</text>
+</svg>

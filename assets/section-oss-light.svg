@@ -1,0 +1,7 @@
+<svg viewBox="0 0 880 46" width="880" height="46" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="9" width="32" height="24" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="16.5" y="25" text-anchor="middle" fill="#0284c7" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="600">01</text>
+  <text x="44" y="26" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="600" letter-spacing="-0.2">Selected Open Source &amp; Developer Tools</text>
+  <text x="880" y="25" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">2,940+ MARKETPLACE INSTALLS</text>
+  <line x1="0" y1="44.5" x2="880" y2="44.5" stroke="#e2e8f0" stroke-width="1"/>
+</svg>

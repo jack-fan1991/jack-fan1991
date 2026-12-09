@@ -1,0 +1,7 @@
+<svg viewBox="0 0 880 46" width="880" height="46" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.5" y="9" width="32" height="24" rx="6" fill="#141925" stroke="#222736" stroke-width="1"/>
+  <text x="16.5" y="25" text-anchor="middle" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5" font-weight="600">02</text>
+  <text x="44" y="26" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="600" letter-spacing="-0.2">Core Stack &amp; Contact</text>
+  <text x="880" y="25" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">TAIPEI, TAIWAN</text>
+  <line x1="0" y1="44.5" x2="880" y2="44.5" stroke="#222736" stroke-width="1"/>
+</svg>
